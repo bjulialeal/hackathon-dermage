@@ -1,4 +1,4 @@
-# hackathon-dermage
+# Hackathon-Dermage
 
 #  Datathon Dermage — Pipeline de Machine Learning para Análise de Recompra
  
